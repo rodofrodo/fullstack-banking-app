@@ -21,7 +21,7 @@
     background-color: #CAFAFF;
     border-radius: 22px; 
     padding: 25px 25px 15px 25px;
-    width: 550px;
+    width: 553px;
     flex-shrink: 0;
 }
 
@@ -29,16 +29,40 @@
     background-color: #CAFFED; /* Opcjonalny kolor tła (jasnozielony z poprzednich designów) */
     border-radius: 22px;
     padding: 25px;
-    flex-grow: 1; /* KLUCZOWE: Sprawia, że sekcja wypełni całą wolną przestrzeń do prawej krawędzi (do 1300px) */
+    width: 382px;
 }
 
-/* TODO: Add content for this section */
+.settings-section {
+    background-color: #EFCAFF; /* Opcjonalny kolor tła (jasnozielony z poprzednich designów) */
+    border-radius: 22px;
+    padding: 25px;
+    width: 300px;
+}
+
+.settings-btn {
+    background-color: #D7F2FF; 
+    border: none; 
+    padding: 10px 25px; 
+    border-radius: 50px; 
+    cursor: pointer; 
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0083C5;
+}
 
 .section-title {
     margin: 0 0 20px 0; 
     font-size: 22px; 
     color: #000; 
     font-weight: bold; 
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.section-description {
+    margin: 0 0 20px 0; 
+    font-size: 16px; 
+    color: #696969; 
     font-family: 'Inter', system-ui, sans-serif;
 }
 
